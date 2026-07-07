@@ -1,0 +1,56 @@
+/* ========================================================== */
+/* BACK TO TOP */
+/* ========================================================== */
+
+
+#backToTop{
+
+    position: fixed;
+
+    right: 25px;
+
+    bottom: 25px;
+
+    width: 55px;
+
+    height: 55px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: var(--color-principal);
+
+    color: black;
+
+    font-size: 1.2rem;
+
+    cursor: pointer;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: .3s;
+
+    box-shadow: var(--sombra);
+
+    z-index: 999;
+
+}
+
+
+#backToTop.show{
+
+    opacity: 1;
+
+    visibility: visible;
+
+}
+
+
+#backToTop:hover{
+
+    transform: translateY(-5px);
+    
+}

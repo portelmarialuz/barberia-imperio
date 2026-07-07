@@ -1,0 +1,258 @@
+/* ======================================================= */
+/* RESPONSIVE */
+/* ======================================================= */
+
+
+/* ======================================================= */
+/* TABLETS (HASTA 992PX) */
+/* ======================================================= */
+
+
+@media (max-width: 992px){
+
+    h1{
+
+        font-size: 3.5rem;
+
+    }
+
+    h2{
+
+        font-size: 2.3rem;
+
+    }
+
+    .container{
+
+        width: 92%;
+
+    }
+
+}
+
+
+/* ======================================================= */
+/* CELULARES (HASTA 768PX) */
+/* ======================================================= */
+
+
+@media (max-width: 768px){
+
+    .menu-toggle{
+
+        display:block;
+
+    }
+
+    .navbar{
+
+        position: absolute;
+
+        top: 80px;
+
+        left: 0;
+
+        width: 100%;
+
+        background: var(--color-negro);
+
+        display: none;
+
+        padding-bottom: 20px;
+
+    }
+
+    .navbar.active{
+
+        display: block;
+
+    }
+
+    .nav-links{
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 25px;
+
+        padding: 30px 0;
+
+    }
+
+}
+
+
+/* ======================================================= */
+/* HERO */
+/* ======================================================= */
+
+
+@media (max-width: 768px){
+
+    .hero h1{
+
+        font-size: 2.8rem;
+
+    }
+
+    .hero p{
+
+        font-size: 1.1rem;
+
+    }
+
+    .botones{
+
+        flex-direction: column;
+
+        align-items: center;
+
+    }
+
+}
+
+
+/* ======================================================= */
+/* GALERÍA */
+/* ======================================================= */
+
+
+@media (max-width:992px){
+
+    .galeria{
+
+        grid-template-columns: repeat(2,1fr);
+
+    }
+
+}
+
+/* ======================================================= */
+/* GALERÍA PARA CELULAR */
+/* ======================================================= */
+
+
+@media (max-width: 768px){
+
+    .galeria{
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+
+/* ======================================================= */
+/* SERVICIOS Y PRECIOS */
+/* ======================================================= */
+
+
+@media (max-width: 768px){
+
+    .container-servicios,
+
+    .container-precios{
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+
+/* ======================================================= */
+/* NOSOTROS */
+/* ======================================================= */
+
+
+@media (max-width: 768px){
+
+    #nosotros .container{
+
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+    }
+
+    .estadisticas{
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 25px;
+
+    }
+
+}
+
+
+/* ======================================================= */
+/* SERVICIOS */
+/* ======================================================= */
+
+
+@media (max-width: 768px){
+
+    .titulo-seccion{
+
+        flex-direction: column;
+
+        gap: 15px;
+
+    }
+
+}
+
+
+/* ======================================================= */
+/* FOOTER */
+/* ======================================================= */
+
+@media (max-width: 992px){
+
+    .footer-grid{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-marca{
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 768px){
+
+    .footer-grid{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-marca p{
+        max-width: 100%;
+    }
+
+    .footer-redes{
+        justify-content: center;
+    }
+
+    .footer-links,
+    .footer-contacto{
+        align-items: center;
+    }
+
+    .footer-contacto li{
+        justify-content: center;
+    }
+
+    .footer-inferior{
+        flex-direction: column;
+        text-align: center;
+    }
+
+}

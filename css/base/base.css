@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+html{
+
+    scroll-behavior: smooth;
+
+}
+
+
+body{
+
+    background: var(--color-negro);
+
+    color: var(--color-blanco);
+
+    font-family: "Poppins", sans-serif;
+    
+}
+
+
+.subtitulo{
+
+    text-align: center;
+
+    color: var(--color-texto);
+
+    max-width: 600px;
+
+    margin: 10px auto 0;
+
+    line-height: 1.7;
+
+    font-size: 1rem;
+
+    opacity: .9;
+    
+}
+
+
+/* ===================================================== */
+/* CONTENEDOR */
+/* ===================================================== */
+
+
+.container{
+
+    width: min(1200px, 90%);
+
+    margin: auto;
+
+}
+
+
+/* ===================================================== */
+/* TITULOS DE SECCIONES */
+/* ===================================================== */
+
+
+.titulo-seccion{
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    margin-bottom: 20px;
+
+    flex-wrap: wrap; 
+
+}
+
+
+/* ===================================================== */
+/* ETIQUETA DORADA */
+/* ===================================================== */
+
+
+.etiqueta-seccion{
+
+    display: inline-flex;
+
+    align-items: center;
+
+    padding: 10px 22px;
+
+    border: 2px solid var(--color-principal);
+
+    border-radius: 50px;
+
+    color: var(--color-principal);
+
+    font-size: .9rem;
+
+    font-weight: 600;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+}
+
+
+.etiqueta-seccion::before{
+
+    content: "•";
+
+    margin-left: 12px;
+
+}
+
+
+.etiqueta-seccion::after{
+
+    content: "•";
+
+    margin-left: 12px;
+    
+}

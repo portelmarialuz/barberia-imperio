@@ -1,0 +1,67 @@
+/* =============================================================== */
+/* LIGHTBOX */
+/* =============================================================== */
+
+
+.lightbox{
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0, 0, 0, .9);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: .4s;
+
+    z-index: 9999;
+
+}
+
+
+.lightbox.active{
+
+    opacity: 1;
+
+    visibility: visible;
+
+}
+
+
+.lightbox img{
+
+    max-width: 90%;
+
+    max-height: 85vh;
+
+    border-radius: 15px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .5);
+
+}
+
+
+.cerrar{
+
+    position: absolute;
+
+    top: 30px;
+
+    right: 40px;
+
+    color: white;
+
+    font-size: 45px;
+
+    cursor: pointer;
+    
+}

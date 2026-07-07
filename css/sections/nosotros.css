@@ -1,0 +1,169 @@
+/* =========================================== */
+/* SOBRE NOSOTROS */
+/* CONTENEDOR */
+/* =========================================== */
+
+
+#nosotros{
+
+    padding: 120px 0;
+
+}
+
+
+/* =========================================== */
+/* GRID */
+/* =========================================== */
+
+
+#nosotros .container{
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 60px;
+
+    align-items: center;
+
+}
+
+
+/* =========================================== */
+/* IMAGEN */
+/* =========================================== */
+
+
+.nosotros-imagen img{
+
+    width: 100%;
+
+    border-radius: 20px;
+
+    box-shadow: var(--sombra);
+
+}
+
+
+/* =========================================== */
+/* TITULO */
+/* =========================================== */
+
+
+#nosotros h2{
+
+    color: var(--color-principal);
+
+    font-size: 2.8rem;
+
+    margin-bottom: 25px;
+
+}
+
+
+/* =========================================== */
+/* TEXTO */
+/* =========================================== */
+
+
+.nosotros-texto p{
+
+    color: var(--color-texto);
+
+    line-height: 1.9;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* =========================================== */
+/* ESTADISTICAS */
+/* =========================================== */
+
+
+.estadisticas{
+
+    grid-column: 1 / -1;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 70px;
+
+    margin-top: 20px;
+
+    padding-top: 25px;
+
+    border-top: 1px solid rgba(255, 255, 255, .08);
+
+}
+
+
+/* =========================================== */
+/* ESTADISTICAS */
+/* CADA BLOQUE */
+/* =========================================== */
+
+
+.estadisticas div{
+
+    text-align: center;
+
+}
+
+
+/* =========================================== */
+/* APARICIÓN ESCALONADA (NO TODAS JUNTAS) */
+/* =========================================== */
+
+.estadisticas div{
+
+    opacity: 0;
+
+    transform: translateY(30px);
+
+    transition: opacity .6s ease, transform .5s ease;
+
+}
+
+.reveal.active .estadisticas div{
+
+    opacity: 1;
+
+    transform: translateY(0);
+    
+}
+
+.estadisticas div:nth-child(1){ transition-delay: 0s; }
+.estadisticas div:nth-child(2){ transition-delay: .15s; }
+.estadisticas div:nth-child(3){ transition-delay: .3s; }
+
+
+/* =========================================== */
+/* ESTADISTICAS */
+/* NUMERO */
+/* =========================================== */
+
+
+.estadisticas h3{
+
+    color: var(--color-principal);
+
+    font-size: 2rem;
+
+}
+
+
+/* =========================================== */
+/* ESTADISTICAS */
+/* TEXTO */
+/* =========================================== */
+
+
+.estadisticas span{
+
+    color: var(--color-texto);
+    
+}

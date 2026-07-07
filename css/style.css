@@ -1,0 +1,36 @@
+/* ESTE ARRCHIVO NO TENDRA ESILOS */
+/* SOLO CONECTARA TODOS LOS DEMAS */
+
+
+/* ABSTRACTS */
+@import url("abstracts/variables.css");
+
+/* BASE */
+@import url("base/base.css");
+@import url("base/typography.css");
+
+/* LAYOUT */
+@import url("layout/header.css");
+@import url("layout/footer.css");
+
+/* COMPONENTS */
+@import url("components/buttons.css");
+@import url("components/cards.css");
+@import url("components/back-to-top.css");
+@import url("components/lightbox.css");
+@import url("components/loader.css");
+
+/* SECTIONS */
+@import url("sections/hero.css");
+@import url("sections/nosotros.css");
+@import url("sections/servicios.css");
+@import url("sections/galeria.css");
+@import url("sections/precios.css");
+@import url("sections/opiniones.css");
+@import url("sections/contacto.css");
+@import url("sections/redes.css");
+
+
+/* UTILITIES */
+@import url("utilities/animations.css");
+@import url("utilities/responsive.css");

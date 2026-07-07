@@ -1,0 +1,63 @@
+@keyframes fadeUp{
+
+    from{
+
+        opacity: 0;
+
+        transform: translateY(40px);
+
+    }
+
+    to{
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* =============================================================== */
+/* ANIMACIONES AL HACER SCROLL */
+/* =============================================================== */
+
+
+.reveal{
+
+    opacity: 0;
+
+    transform: translateY(50px);
+
+    transition: opacity .8s ease, transform .8s ease;
+
+}
+
+
+.reveal.active{
+
+    opacity: 1;
+
+    transform: translateY(0);
+
+
+}
+
+
+/* =============================================================== */
+/* CARGA DE IMÁGENES CON EFECTO FADE */
+/* =============================================================== */
+
+.logo img,
+.nosotros-imagen img,
+.opinion-card img{
+    opacity: 0;
+    transition: opacity .8s ease;
+}
+
+.logo img.cargada,
+.nosotros-imagen img.cargada,
+.opinion-card img.cargada{
+    opacity: 1;
+}

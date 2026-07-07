@@ -1,0 +1,56 @@
+#loader{
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    background: var(--color-negro);
+    transition: opacity .6s ease, visibility .6s ease;
+}
+
+.loader-logo{
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    animation: loaderPulso 1.4s ease-in-out infinite;
+}
+
+@keyframes loaderPulso{
+    0%, 100%{ transform: scale(1); opacity: .7; }
+    50%{ transform: scale(1.12); opacity: 1; }
+}
+
+.loader-barra{
+    width: 140px;
+    height: 3px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, .1);
+    overflow: hidden;
+}
+
+.loader-barra span{
+    display: block;
+    width: 40%;
+    height: 100%;
+    border-radius: 10px;
+    background: var(--color-principal);
+    animation: loaderBarra 1.2s ease-in-out infinite;
+}
+
+@keyframes loaderBarra{
+    0%{ transform: translateX(-100%); }
+    100%{ transform: translateX(350%); }
+}
+
+#loader.oculto{
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+body.bloqueado{
+    overflow: hidden;
+}
